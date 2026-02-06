@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teja's Anime Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto+Mono&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Roboto Mono', monospace;
+      overflow-x: hidden;
+      background: #0f2027;
+      color: #fff;
+      animation: bgAnim 20s infinite alternate;
+    }
+
+    @keyframes bgAnim {
+      0% { background: linear-gradient(120deg, #0f2027, #203a43, #2c5364); }
+      50% { background: linear-gradient(120deg, #1a2a6c, #b21f1f, #fdbb2d); }
+      100% { background: linear-gradient(120deg, #0f2027, #203a43, #2c5364); }
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px 40px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header h1 {
+      font-family: 'Press Start 2P', cursive;
+      font-size: 3em;
+      color: #00f0ff;
+      text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff, 0 0 30px #00f0ff;
+      animation: neonGlow 1.5s ease-in-out infinite alternate;
+    }
+
+    @keyframes neonGlow {
+      0% { text-shadow: 0 0 5px #00f0ff, 0 0 10px #00f0ff, 0 0 20px #00f0ff; }
+      100% { text-shadow: 0 0 20px #00f0ff, 0 0 30px #00f0ff, 0 0 40px #00f0ff; }
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2em;
+      color: #fff;
+      text-shadow: 0 0 5px #fff;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    nav a {
+      padding: 10px 20px;
+      border: 2px solid #00f0ff;
+      border-radius: 25px;
+      color: #00f0ff;
+      font-weight: bold;
+      transition: 0.4s;
+    }
+
+    nav a:hover {
+      background: #00f0ff;
+      color: #000;
+      transform: scale(1.1);
+      box-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      color: #00f0ff;
+      font-size: 2.5em;
+      margin-bottom: 40px;
+      text-shadow: 0 0 10px #00f0ff;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid #00f0ff;
+      border-radius: 15px;
+      padding: 20px;
+      width: 250px;
+      text-align: center;
+      transition: transform 0.5s, box-shadow 0.5s;
+      opacity: 0;
+      animation: fadeIn 1s forwards;
+    }
+
+    .card:nth-child(1) { animation-delay: 0.3s; }
+    .card:nth-child(2) { animation-delay: 0.6s; }
+    .card:nth-child(3) { animation-delay: 0.9s; }
+    .card:nth-child(4) { animation-delay: 1.2s; }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    .card:hover {
+      transform: scale(1.1) rotate(1deg);
+      box-shadow: 0 0 20px #00f0ff, 0 0 40px #00f0ff;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      border: 2px solid #00f0ff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 10px 20px 10px;
+      background: rgba(0,0,0,0.7);
+      color: #00f0ff;
+      text-shadow: 0 0 5px #00f0ff;
+      font-family: 'Press Start 2P', cursive;
+    }
+
+    footer .made-by {
+      display: block;
+      font-size: 0.8em;
+      color: #ff00ff;
+      text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+      margin-top: 5px;
+    }
+
+    /* Floating stars */
+    .star {
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: #fff;
+      border-radius: 50%;
+      animation: starAnim linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes starAnim {
+      0% { transform: translateY(0) translateX(0); opacity: 0.8; }
+      100% { transform: translateY(-1000px) translateX(50px); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Teja</h1>
+    <p>8th Grade | Anime & Photo Editor | Video Learning Enthusiast | Sri Chaithanya School, Nandyal</p>
+    <nav>
+      <a href="#anime">Anime</a>
+      <a href="#photos">Photos</a>
+      <a href="#videos">Videos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="anime">
+    <h2>Anime Editing</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://via.placeholder.com/250x150.png?text=Anime+1" alt="Anime 1">
+        <h3>First Anime Edit</h3>
+        <p>Learning transitions, colors, and effects.</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/250x150.png?text=Anime+2" alt="Anime 2">
+        <h3>Clip Remix</h3>
+        <p>Combining multiple clips with smooth edits.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="photos">
+    <h2>Photo Editing</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://via.placeholder.com/250x150.png?text=Photo+1" alt="Photo 1">
+        <h3>Creative Poster</h3>
+        <p>Enhancing colors and composition using Photoshop.</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/250x150.png?text=Photo+2" alt="Photo 2">
+        <h3>Meme Fun</h3>
+        <p>Learning typography and humor with editing tools.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="videos">
+    <h2>Video Learning</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://via.placeholder.com/250x150.png?text=Video+1" alt="Video 1">
+        <h3>Editing Tutorial</h3>
+        <p>Step-by-step guide on basic editing techniques.</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/250x150.png?text=Video+2" alt="Video 2">
+        <h3>Practice Experiment</h3>
+        <p>Combining anime and photo edits for learning.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:teja@nandyal.com">teja@nandyal.com</a></p>
+    <p>School: Sri Chaithanya, Nandyal</p>
+  </section>
+
+  <footer>
+    &copy; 2026 Teja
+    <span class="made-by">MADE BY MaKeNaToER</span>
+  </footer>
+
+  <!-- Floating stars -->
+  <script>
+    const header = document.querySelector('header');
+    for (let i = 0; i < 50; i++) {
+      let star = document.createElement('div');
+      star.classList.add('star');
+      star.style.left = Math.random() * window.innerWidth + 'px';
+      star.style.top = Math.random() * window.innerHeight + 'px';
+      star.style.width = Math.random()*3 + 1 + 'px';
+      star.style.height = star.style.width;
+      star.style.animationDuration = 5 + Math.random()*5 + 's';
+      header.appendChild(star);
+    }
+  </script>
+
+</body>
+</html>
